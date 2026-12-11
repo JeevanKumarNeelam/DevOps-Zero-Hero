@@ -1,0 +1,244 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #172238;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 980px;
+    width: 92%;
+    margin: auto;
+}
+
+.header {
+    border-bottom: 1px solid #e5eaf1;
+}
+
+.nav {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #172238;
+}
+
+.logo {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: #176b58;
+    color: white;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.nav-text {
+    color: #667085;
+    font-size: 13px;
+}
+
+.hero {
+    padding: 65px 0 45px;
+}
+
+.eyebrow {
+    color: #176b58;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 52px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    margin: 15px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #667085;
+    font-size: 16px;
+}
+
+main {
+    padding: 15px 0 75px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.section-header h2 {
+    font-size: 20px;
+}
+
+.section-header span {
+    color: #667085;
+    font-size: 12px;
+}
+
+.lesson-card {
+    border: 1px solid #e5eaf1;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(24,42,70,0.06);
+}
+
+.lesson-header {
+    padding: 23px 28px;
+    background: #f5faf8;
+    border-bottom: 1px solid #e5eaf1;
+}
+
+.day-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.day-number {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: #176b58;
+    color: white;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.day-info small {
+    color: #667085;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 11px;
+}
+
+.day-info p {
+    color: #475467;
+    font-size: 13px;
+}
+
+.lesson-body {
+    padding: 30px;
+}
+
+.content-section {
+    margin-bottom: 28px;
+}
+
+.content-section h3,
+.conclusion h3 {
+    color: #176b58;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+.lesson-title {
+    font-size: 30px;
+    line-height: 1.3;
+    letter-spacing: -0.7px;
+}
+
+.main-point {
+    padding: 19px 20px;
+    background: #eef4fc;
+    border: 1px solid #dce7f5;
+    border-radius: 11px;
+    color: #31445f;
+}
+
+.points-list {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+}
+
+.points-list li {
+    position: relative;
+    padding-left: 25px;
+    color: #475467;
+}
+
+.points-list li::before {
+    content: "";
+    position: absolute;
+    left: 3px;
+    top: 11px;
+    width: 8px;
+    height: 8px;
+    background: #27896d;
+    border-radius: 50%;
+}
+
+.conclusion {
+    padding: 20px;
+    background: #eaf5f1;
+    border: 1px solid #d7ebe3;
+    border-radius: 11px;
+}
+
+.conclusion p {
+    color: #31594d;
+}
+
+footer {
+    border-top: 1px solid #e5eaf1;
+    padding: 24px 0;
+    color: #8792a4;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .nav-text {
+        display: none;
+    }
+
+    .hero {
+        padding: 45px 0 35px;
+    }
+
+    .lesson-header {
+        padding: 18px;
+    }
+
+    .lesson-body {
+        padding: 22px 18px;
+    }
+
+    .lesson-title {
+        font-size: 25px;
+    }
+
+    .section-header {
+        align-items: flex-start;
+        gap: 8px;
+        flex-direction: column;
+    }
+}
